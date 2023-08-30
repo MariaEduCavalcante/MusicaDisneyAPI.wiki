@@ -2,33 +2,29 @@ Rotas para interagir e fazer mudanças nas tabelas.
 * ## Song
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar todas as músicas
-GET| |Consultar músicas por um filme
+GET|/MusicDisney/Song|Consultar todas as músicas
+GET|/MusicDisney/Song/{name}|Consultar músicas por um filme
 
 * ## Film
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar todos os filmes
-GET| |Consultar filmes pela categoria
-PUT| |Atualizar a avaliação de um filme específico
+GET|/MusicDisney/Film|Consultar todos os filmes
+GET|/MusicDisney/Film/{id}|Consultar filmes pela categoria
+PUT|/MusicDisney/Film|Atualizar a avaliação de um filme específico
 
 * ## Composer
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar todos com compositores
-GET| |Consultar um compositor específico por nome
-POST| |Adiciona um novo compositor
+GET|/MusicDisney/Composer|Consultar todos com compositores
+GET|/MusicDisney/Composer/{name}|Consultar um compositor específico por nome
+POST|/MusicDisney/Composer|Adiciona um novo compositor
 
 * ## Favorites
 Método | Endpoint | Funcionalidade
 :----:|:------:|:-----:
-GET| |Consultar todos os favoritos
-PUT| |Atualizar a música de determinada posição
+GET|/MusicDisney/Favorites|Consultar todos os favoritos
+PUT|/MusicDisney/Favorites|Atualizar a música de determinada posição
 
-* ## MusicVideo
-Método | Endpoint | Funcionalidade
-:----:|:------:|:-----:
-GET| |Consultar os Videos Clipes por nome 
 
 
 
