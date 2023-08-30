@@ -1,4 +1,3 @@
-# Rotas
 Rotas para interagir e fazer mudanças nas tabelas.
 * ## Song
 Método | Endpoint | Funcionalidade
