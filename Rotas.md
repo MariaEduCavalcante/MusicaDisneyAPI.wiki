@@ -23,7 +23,7 @@ POST|/MusicDisney/Composer|Adiciona um novo compositor
 Método | Endpoint | Funcionalidade | Parâmetro
 :----:|:------:|:-----:|:-----:
 GET|/MusicDisney/Favorites|Consultar todos os favoritos|Nenhum
-PUT|/MusicDisney/Favorites|Atualizar a música de determinada posição|id da posição(1-5) e id da música
+PUT|/MusicDisney/Favorites|Atualizar a música de determinada posição|id da posição(1-5) e nome da música
 
 
 
